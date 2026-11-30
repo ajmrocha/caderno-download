@@ -16,14 +16,24 @@ O link sempre leva à versão mais nova. Todas as versões estão em [Releases](
 
 Para desinstalar: **Configurações do Windows → Aplicativos → Caderno**.
 
+## Versão portátil (sem instalar)
+
+**[Baixar a versão portátil (Caderno-portatil.zip)](https://github.com/ajmrocha/caderno-download/releases/latest/download/Caderno-portatil.zip)**
+
+Para usar num pendrive ou num computador onde você não quer instalar nada:
+
+1. Descompacte o arquivo. Sai uma pasta chamada **Caderno**.
+2. Dê dois cliques em **caderno.exe**, dentro dela. O mesmo aviso do Windows pode aparecer na primeira vez.
+3. Os cadernos ficam na pasta **dados**, criada dentro da pasta Caderno. Para levar para outro computador, copie a pasta Caderno inteira. Não apague o arquivo `portatil.txt`.
+
 ## Requisitos
 
 - Windows 10 ou 11, de 64 bits.
-- Cerca de 125 MB para baixar.
+- Cerca de 125 MB para baixar o instalador, ou 161 MB a versão portátil.
 
 ## Seus dados
 
-Os cadernos ficam no seu computador, na pasta `%APPDATA%\caderno`. Não há conta nem nuvem. Desinstalar o app não apaga os cadernos.
+Os cadernos ficam no seu computador: na pasta `%APPDATA%\caderno` com o instalador, ou na pasta `dados` da versão portátil. Não há conta nem nuvem. Desinstalar o app não apaga os cadernos.
 
 ## IA (opcional)
 
