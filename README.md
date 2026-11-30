@@ -23,6 +23,7 @@ Como instalar: veja [Instalar](#instalar) e [Versão portátil](#versão-portát
 - [Destaques](#destaques)
 - [Quadros e linhas divisórias](#quadros-e-linhas-divisórias)
 - [Formas e setas](#formas-e-setas)
+- [Tabelas](#tabelas)
 - [Imagens](#imagens)
 - [Anotações](#anotações)
 - [Aparência](#aparência)
@@ -48,9 +49,10 @@ Como instalar: veja [Instalar](#instalar) e [Versão portátil](#versão-portát
 O editor é visual: o que aparece é o resultado, sem `**` ou `#` na tela.
 
 - **Barrinha da seleção:** ao selecionar um trecho aparece uma barrinha com **B** (negrito), ***I*** (itálico), **A−** e **A+** (letra menor ou maior só no trecho), e os ícones **Destacar**, **Quadro** e **Anotar**. O **⋯** abre o resto das opções.
-- **Botão direito:** o mesmo menu em qualquer lugar. Sobre um trecho selecionado, ele começa por **Destacar…**, **Anotar o trecho**, **Perguntar à IA** e **Traduzir…**. Depois vêm **Emoji ou símbolo…**, **Alinhar**, **Desenhar**, **Linha divisória**, **Quadro**, **Duas colunas lado a lado**, **Página em duas colunas** e **Esconder o nome da página**.
+- **Botão direito:** o mesmo menu em qualquer lugar. Sobre um trecho selecionado, ele começa por **Destacar…**, **Anotar o trecho**, **Perguntar à IA** e **Traduzir…**. Depois vêm **Emoji ou símbolo…**, **Alinhar**, **Desenhar**, **Linha divisória**, **Quadro**, **Tabela…**, **Duas colunas lado a lado**, **Página em duas colunas** e **Esconder o nome da página**.
 - **Alinhar:** no botão direito, **Alinhar** põe o parágrafo (ou os parágrafos selecionados) à esquerda, no centro, à direita ou justificado. Clicar de novo no mesmo volta ao normal da página. Atalhos: **Ctrl+Shift+L**, **E**, **R** e **J**.
 - **Emojis e símbolos:** **Emoji ou símbolo…** no botão direito, ou **Ctrl + .** no texto. A busca é em português (coração, seta, estrela…), e os usados ficam em **Recentes**. A última aba, **Setas e formas**, tem setas (→ ⇒ ↳), formas (● ■ ◆ ★), marcas (✓ ✗ ☐) e sinais (± ≠ ½). Elas entram como letras, na cor do texto. **Shift + clique** põe vários sem fechar.
+- **Vários trechos de uma vez:** com o **Ctrl** apertado, arraste (ou dê um clique duplo numa palavra) para selecionar mais um trecho sem perder os anteriores. Destacar, negrito, itálico, sublinhado, tamanho da letra e alinhamento valem para todos de uma vez, e um **Ctrl+Z** desfaz tudo. **Ctrl+C** copia o texto de todos, um por linha. Anotar, traduzir, perguntar à IA e quadro pedem um trecho só. Digitar, apagar, **Esc** ou clicar sem o Ctrl voltam a um trecho só.
 - **Atalhos de digitação:** no começo da linha, `# `, `## ` e `### ` viram títulos; `- ` vira lista; `1. ` vira lista numerada; `> ` vira citação; ` ``` ` vira bloco de código; `---` vira linha divisória.
 - **Pauta alinhada:** todo bloco (título, lista, citação, código, quadro, imagem) ocupa um número inteiro de linhas, então o texto nunca sai das linhas do papel. Um trecho com letra maior também não muda a altura da linha.
 
@@ -89,6 +91,16 @@ São 19 tipos, cada um em várias cores, e podem ser combinados (por exemplo, ma
 - **Ainda não tem:** texto dentro da forma, girar e desenho livre. As formas saem no PDF; no Word e no Markdown, ficam de fora.
 
 ![Retângulo, elipse e setas desenhados sobre a página](docs/imagens/formas.png)
+
+### Tabelas
+
+- **Inserir:** botão direito → **Tabela…**. Passe o mouse na grade para escolher quantas colunas e linhas e clique. A primeira linha vem como título, em negrito.
+- **Escrever:** **Tab** vai para a célula seguinte (na última, cria uma linha nova) e **Shift+Tab** volta.
+- **Linhas e colunas:** botão direito dentro da tabela. **Linha**: acima, abaixo ou apagar; **Coluna**: à esquerda, à direita ou apagar; **Linha de título** liga e desliga; **Apagar a tabela**.
+- **Mesclar:** arraste de uma célula para outra para selecionar várias e use **Mesclar as células** no botão direito. **Dividir a célula** separa de novo.
+- **Na pauta:** cada linha da tabela ocupa linhas inteiras do papel. No pautado e no quadriculado, as linhas do papel separam as linhas da tabela, com faixas alternadas; no liso e no pontilhado, a tabela tem a grade completa.
+- **Ainda não tem:** arrastar a largura das colunas (elas dividem a largura por igual). Na tradução da página, a tabela fica como está, sem ser traduzida.
+- **Arquivos:** a tabela sai no PDF, no Word e no Markdown, e tabelas de arquivos do Word e do Markdown abertos no Caderno chegam como tabelas.
 
 ### Imagens
 
@@ -197,6 +209,8 @@ Um painel de conversa ao lado da página (**Ctrl+J** ou o ícone de conversa no 
 | Ctrl+Shift+L / E / R / J | Alinhar o parágrafo à esquerda / no centro / à direita / justificado |
 | Ctrl + . | Emojis, setas, formas e sinais |
 | Shift (desenhando) / Esc | Forma reta ou de lados iguais / cancelar o desenho |
+| Ctrl + arrastar / Ctrl + clique duplo | Selecionar mais um trecho, sem perder os anteriores |
+| Tab / Shift+Tab | Célula seguinte / anterior da tabela |
 | Ctrl + / Ctrl − / Ctrl 0 | Letra do texto maior / menor / padrão (também Ctrl + roda do mouse) |
 | Ctrl+Z / Ctrl+Y | Desfazer / refazer |
 | PageUp / PageDown | Virar a folha (página em duas colunas) |
